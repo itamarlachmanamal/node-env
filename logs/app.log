@@ -34,3 +34,7 @@
 [2025-12-30 11:57:02] INFO: [users.router.ts] got value John undefined from request body, creating user
 [2025-12-30 11:57:02] INFO: [users.router.ts] user added successfully: John
 [2025-12-30 11:57:28] INFO: [users.router.ts] Creating a new user
+[2025-12-30 11:58:22] INFO: [index.ts] 🛠 Debug mode is ON
+[2025-12-30 11:58:22] INFO: [index.ts] 🚀 My TypeScript App is running on port 2000
+[2025-12-30 11:58:24] INFO: [users.router.ts] Fetching all users
+[2025-12-30 11:58:25] INFO: [users.router.ts] Fetching all users
