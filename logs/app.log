@@ -1,3 +1,36 @@
 [2025-12-30 11:42:15] INFO: [index.ts] 🛠 Debug mode is ON
 [2025-12-30 11:42:15] INFO: [index.ts] 🚀 My TypeScript App is running on port 2000
 [2025-12-30 11:42:28] INFO: [users.router.ts] Fetching all users
+[2025-12-30 11:44:20] INFO: [index.ts] 🛠 Debug mode is ON
+[2025-12-30 11:44:20] INFO: [index.ts] 🚀 My TypeScript App is running on port 2000
+[2025-12-30 11:45:06] INFO: [index.ts] 🛠 Debug mode is ON
+[2025-12-30 11:45:06] INFO: [index.ts] 🚀 My TypeScript App is running on port 2000
+[2025-12-30 11:46:27] INFO: [index.ts] 🛠 Debug mode is ON
+[2025-12-30 11:46:27] INFO: [index.ts] 🚀 My TypeScript App is running on port 2000
+[2025-12-30 11:46:29] ERROR: [users.router.ts] Error fetching users: Error: Simulated error
+[2025-12-30 11:50:22] INFO: [index.ts] 🛠 Debug mode is ON
+[2025-12-30 11:50:22] INFO: [index.ts] 🚀 My TypeScript App is running on port 2000
+[2025-12-30 11:51:01] INFO: [index.ts] 🛠 Debug mode is ON
+[2025-12-30 11:51:01] INFO: [index.ts] 🚀 My TypeScript App is running on port 2000
+[2025-12-30 11:51:06] INFO: [users.router.ts] Fetching all users
+[2025-12-30 11:52:47] INFO: [users.router.ts] Creating a new user
+[2025-12-30 11:52:47] INFO: [users.router.ts] getting data from request body
+[2025-12-30 11:52:47] INFO: [users.router.ts] got value Demo User dem,o@test.com from request body, creating user
+[2025-12-30 11:52:47] INFO: [users.router.ts] user added successfully: Demo User
+[2025-12-30 11:53:30] INFO: [users.router.ts] Fetching all users
+[2025-12-30 11:53:38] INFO: [users.router.ts] Fetching all users
+[2025-12-30 11:53:59] INFO: [users.router.ts] Creating a new user
+[2025-12-30 11:53:59] INFO: [users.router.ts] getting data from request body
+[2025-12-30 11:53:59] INFO: [users.router.ts] got value John john@test.com from request body, creating user
+[2025-12-30 11:53:59] INFO: [users.router.ts] user added successfully: John
+[2025-12-30 11:54:53] INFO: [users.router.ts] Creating a new user
+[2025-12-30 11:54:53] INFO: [users.router.ts] getting data from request body
+[2025-12-30 11:54:53] INFO: [users.router.ts] got value John undefined from request body, creating user
+[2025-12-30 11:54:53] INFO: [users.router.ts] user added successfully: John
+[2025-12-30 11:56:58] INFO: [index.ts] 🛠 Debug mode is ON
+[2025-12-30 11:56:58] INFO: [index.ts] 🚀 My TypeScript App is running on port 2000
+[2025-12-30 11:57:02] INFO: [users.router.ts] Creating a new user
+[2025-12-30 11:57:02] INFO: [users.router.ts] getting data from request body
+[2025-12-30 11:57:02] INFO: [users.router.ts] got value John undefined from request body, creating user
+[2025-12-30 11:57:02] INFO: [users.router.ts] user added successfully: John
+[2025-12-30 11:57:28] INFO: [users.router.ts] Creating a new user
